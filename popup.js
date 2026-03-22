@@ -84,6 +84,7 @@ async function saveLink() {
 }
 
 async function deleteLink(id) {
+  if (!id) return;
   let links = await getLinks();
   links = links.filter(l => l.id !== id);
   await saveLinks(links);
