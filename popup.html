@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WEBSTASH</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="scanlines"></div>
+  <div class="app">
+    <!-- Title Bar -->
+    <header class="title-bar">
+      <div class="title-bar-left">
+        <div class="title-bar-icon">
+          <img src="icons/icon16.png" alt="">
+        </div>
+        <span class="title-bar-text">WEBSTASH.exe</span>
+      </div>
+      <div class="title-bar-buttons">
+        <div class="tb-btn tb-min">─</div>
+        <div class="tb-btn tb-max">□</div>
+        <div class="tb-btn tb-close">×</div>
+      </div>
+    </header>
+
+    <!-- Menu Bar -->
+    <div class="menu-bar">
+      <span class="menu-item">File</span>
+      <span class="menu-item">Edit</span>
+      <span class="menu-item">View</span>
+      <span class="menu-item active-menu">Stash</span>
+      <span class="menu-item">Help</span>
+      <span class="stash-counter" id="linkCount">[ 0 stashed ]</span>
+    </div>
+
+    <!-- Status marquee -->
+    <div class="marquee-bar">
+      <div class="marquee-content" id="marqueeContent">
+        ⚡ Welcome to WEBSTASH — your personal link vault from the information superhighway ⚡ Save any page with a mini note ⚡ Never lose a bookmark again ⚡
+      </div>
+    </div>
+
+    <!-- Save Section -->
+    <section class="save-section">
+      <div class="section-label">► CURRENT PAGE</div>
+      <div class="current-tab" id="currentTab">
+        <div class="tab-favicon" id="tabFavicon">
+          <div class="favicon-placeholder">🌐</div>
+        </div>
+        <div class="tab-info">
+          <div class="tab-title" id="tabTitle">Loading...</div>
+          <div class="tab-url" id="tabUrl"></div>
+        </div>
+      </div>
+      <div class="note-row">
+        <span class="prompt-caret">C:\&gt;</span>
+        <input type="text" id="noteInput" class="note-input" placeholder="type your note here..." maxlength="120" autocomplete="off" spellcheck="false">
+        <button class="save-btn" id="saveBtn">
+          <span class="save-btn-text">STASH IT</span>
+          <span class="save-btn-icon">⚡</span>
+        </button>
+      </div>
+      <div class="save-feedback" id="saveFeedback">
+        <span class="feedback-icon">✓</span> STASHED SUCCESSFULLY!
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="retro-divider">
+      <span class="divider-diamond">◆</span>
+      <span class="divider-diamond">◆</span>
+      <span class="divider-diamond">◆</span>
+    </div>
+
+    <!-- Search -->
+    <div class="search-bar">
+      <span class="search-label">SEARCH:</span>
+      <input type="text" id="searchInput" class="search-input" placeholder="find your stash..." autocomplete="off" spellcheck="false">
+    </div>
+
+    <!-- Saved Links -->
+    <section class="links-list" id="linksList"></section>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="emptyState">
+      <pre class="ascii-art">
+  ┌─────────────────┐
+  │  NOTHING HERE!  │
+  │                 │
+  │  Stash your     │
+  │  first link     │
+  │  above ↑↑↑      │
+  └─────────────────┘
+      </pre>
+    </div>
+
+    <!-- Footer -->
+    <footer class="status-bar">
+      <span class="status-left">● Online</span>
+      <span class="status-right">WEBSTASH v1.0 © 2026</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
