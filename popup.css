@@ -30,7 +30,7 @@
 body {
   width: 400px;
   min-height: 200px;
-  max-height: 580px;
+  max-height: 600px;
   font-family: 'Silkscreen', cursive;
   background: var(--bg);
   color: var(--text);
@@ -46,7 +46,7 @@ body {
   display: flex;
   flex-direction: column;
   height: 100%;
-  max-height: 580px;
+  max-height: 600px;
   background: var(--bg);
   border: 3px solid var(--border-outer);
   outline: 2px solid var(--bg-dark);
