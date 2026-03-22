@@ -163,7 +163,7 @@ async function saveLinks(links) {
 function showFeedback() {
   const fb = $('#saveFeedback');
   fb.classList.add('show');
-  setTimeout(() => fb.classList.remove('show'), 1600);
+  setTimeout(() => fb.classList.remove('show'), 2000);
 }
 
 function cleanUrl(url) {
