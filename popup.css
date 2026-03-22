@@ -155,7 +155,7 @@ body {
   font-family: 'Silkscreen', cursive;
   font-size: 10px;
   color: var(--accent);
-  animation: marquee 20s linear infinite;
+  animation: marquee 28s linear infinite;
   padding-left: 100%;
 }
 
