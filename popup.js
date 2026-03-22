@@ -12,7 +12,7 @@ async function init() {
 
 async function loadCurrentTab() {
   try {
-    const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+    const [tab] = await chrome.tabs.query({ active: true, lastFocusedWindow: true });
     if (tab) {
       currentTabData = {
         title: tab.title || 'Untitled',
